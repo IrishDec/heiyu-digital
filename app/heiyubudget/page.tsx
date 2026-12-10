@@ -160,6 +160,29 @@ export default function HeiyuBudgetPage() {
 
       <section className="relative overflow-hidden pt-20">
         <div className="relative mx-auto max-w-7xl px-5 py-10 sm:px-6 lg:px-8">
+                  {/* TECHNOLOGY STACK */}
+          <div className="relative mb-4">
+            <h2 className="mb-4 text-xs font-bold uppercase tracking-widest text-indigo-600">
+              Technology Stack
+            </h2>
+            <div className="flex flex-wrap gap-3">
+              {[
+                "Next.js 16",
+                "React 19",
+                "TypeScript",
+                "Tailwind CSS 4",
+                "Supabase",
+                "ESLint",
+              ].map((tech) => (
+                <span
+                  key={tech}
+                  className="rounded-full border border-indigo-200 bg-indigo-50 px-4 py-2 text-sm font-medium text-indigo-700"
+                >
+                  {tech}
+                </span>
+              ))}
+            </div>
+          </div>
           <section className="grid items-center gap-10 py-12 md:grid-cols-[minmax(0,1fr)_420px] lg:gap-14 lg:py-16">
             <div>
               <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.26em] text-indigo-600">

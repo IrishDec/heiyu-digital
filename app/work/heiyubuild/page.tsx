@@ -67,7 +67,20 @@ export default function HeiyuBuildCaseStudy() {
             )}
           </div>
 
-          {/* MAIN PROJECT IMAGE */}
+          <div className="mt-8">
+  <h2 className="mb-4 text-xs font-bold uppercase tracking-widest text-indigo-400">
+    Technology Stack
+  </h2>
+  <div className="flex flex-wrap gap-3">
+    {["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Sharp", "Vercel", "ESLint"].map(tech => (
+      <span key={tech} className="rounded-full border border-indigo-400/20 bg-indigo-400/10 px-4 py-2 text-sm font-medium text-indigo-300">
+        {tech}
+      </span>
+    ))}
+  </div>
+</div>
+
+{/* MAIN PROJECT IMAGE */}
           <div className="mt-12 overflow-hidden rounded-2xl border border-white/10 bg-zinc-900 shadow-2xl shadow-black/40">
             <div className="relative aspect-[3/2] w-full">
               <Image

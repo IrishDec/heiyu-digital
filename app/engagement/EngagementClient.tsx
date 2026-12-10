@@ -67,7 +67,20 @@ useEffect(() => {
 
      
 
-        <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
+        <div className="mb-8">
+  <h2 className="mb-4 text-xs font-bold uppercase tracking-widest text-indigo-400">
+    Technology Stack
+  </h2>
+  <div className="flex flex-wrap gap-3">
+    {["HTML", "CSS", "JavaScript", "Node.js 22", "Express.js", "Supabase", "OpenAI API", "Microsoft Azure", "GitHub Actions"].map((tech) => (
+      <span key={tech} className="rounded-full border border-indigo-400/20 bg-indigo-400/10 px-4 py-2 text-sm font-medium text-indigo-300">
+        {tech}
+      </span>
+    ))}
+  </div>
+</div>
+
+<h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
          White Label AI Quiz Platform for Events, Teams & Online Communities
         </h1>
 

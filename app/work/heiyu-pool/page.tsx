@@ -45,14 +45,27 @@ export default function HeiyuPoolCaseStudy() {
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            {["Hobby Project", "Interactive Game", "Next.js", "Socket.IO", "Matter.js"].map(tag => (
+            {["Hobby Project", "Interactive Game"].map(tag => (
               <span key={tag} className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-zinc-300">
                 {tag}
               </span>
             ))}
           </div>
 
-          <div className="mt-12 overflow-hidden rounded-2xl border border-white/10 bg-zinc-900">
+          <div className="mt-8">
+  <h2 className="mb-4 text-xs font-bold uppercase tracking-widest text-indigo-400">
+    Technology Stack
+  </h2>
+  <div className="flex flex-wrap gap-3">
+    {["Next.js 14", "React 18", "TypeScript", "Tailwind CSS 3", "Matter.js", "Socket.IO", "Node.js", "Render", "QRCode.react", "Lucide React", "ESLint"].map(tech => (
+      <span key={tech} className="rounded-full border border-indigo-400/20 bg-indigo-400/10 px-4 py-2 text-sm font-medium text-indigo-300">
+        {tech}
+      </span>
+    ))}
+  </div>
+</div>
+
+<div className="mt-12 overflow-hidden rounded-2xl border border-white/10 bg-zinc-900">
             <div className="relative aspect-[3/2]">
               <Image
                 src="/portfolio/mockups/HeiyuPool.png"

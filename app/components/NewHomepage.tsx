@@ -11,7 +11,7 @@ const projects = [
     href: "/heiyubudget",
     image: "/images/budgetscreen.jpg",
     gradient: "from-indigo-900/70 to-violet-950",
-    technologies: ["Next.js", "Supabase", "Voice"],
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Supabase", "ESLint"],
   },
   {
     name: "HeiyuQuiz",
@@ -21,7 +21,7 @@ const projects = [
     href: "/engagement",
     image: "/images/createquiz.jpg",
     gradient: "from-violet-900/70 to-fuchsia-950",
-    technologies: ["AI", "Azure", "Supabase"],
+    technologies: ["HTML", "CSS", "JavaScript", "Node.js 22", "Express.js", "Supabase", "OpenAI API", "Microsoft Azure", "GitHub Actions"],
   },
   {
     name: "Heiyu Build",
@@ -31,7 +31,7 @@ const projects = [
     href: "/work/heiyubuild",
     image: "/portfolio/mockups/HeiyuBuild.png",
     gradient: "from-amber-900/50 to-zinc-950",
-    technologies: ["Business Website", "Custom Design"],
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Sharp", "Vercel", "ESLint"],
   },
   {
     name: "Dublin Radon Services",
@@ -41,7 +41,7 @@ const projects = [
     href: "/work/dublin-radon-services",
     image: "/portfolio/mockups/Dublinradon.png",
     gradient: "from-teal-900/60 to-slate-950",
-    technologies: ["Service Website", "Custom Design"],
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Supabase", "Vercel", "ESLint"],
   },
   {
     name: "Trinity of Faith",
@@ -51,7 +51,7 @@ const projects = [
     href: "/work/trinity-of-faith",
     image: "/portfolio/mockups/tof.png",
     gradient: "from-sky-900/60 to-indigo-950",
-    technologies: ["Community", "Web Design"],
+    technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Supabase", "Resend", "Vercel", "ESLint"],
   },
   {
     name: "Heiyu Pool",
@@ -61,7 +61,7 @@ const projects = [
     href: "/work/heiyu-pool",
     image: "/portfolio/mockups/HeiyuPool.png",
     gradient: "from-emerald-900/60 to-slate-950",
-    technologies: ["Next.js", "Socket.IO", "Game Physics"],
+    technologies: ["Next.js 14", "React 18", "TypeScript", "Tailwind CSS 3", "Matter.js", "Socket.IO", "Node.js", "Render", "QRCode.react", "Lucide React", "ESLint"],
   },
 ];
 

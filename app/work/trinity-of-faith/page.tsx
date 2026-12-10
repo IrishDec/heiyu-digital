@@ -63,6 +63,32 @@ export default function TrinityOfFaithCaseStudy() {
               )
             )}
           </div>
+                    {/* TECHNOLOGY STACK */}
+          <div className="mt-8">
+            <h2 className="mb-4 text-xs font-semibold uppercase tracking-widest text-indigo-400">
+              Technology Stack
+            </h2>
+
+            <div className="flex flex-wrap gap-3">
+              {[
+                "Next.js 16",
+                "React 19",
+                "TypeScript",
+                "Tailwind CSS 4",
+                "Supabase",
+                "Resend",
+                "Vercel",
+                "ESLint",
+              ].map((tech) => (
+                <span
+                  key={tech}
+                  className="rounded-full border border-indigo-400/20 bg-indigo-400/10 px-4 py-2 text-sm font-medium text-indigo-300"
+                >
+                  {tech}
+                </span>
+              ))}
+            </div>
+          </div>
 
           <div className="mt-12 overflow-hidden rounded-2xl border border-white/10 bg-zinc-900 shadow-2xl">
             <div className="relative aspect-[3/2] w-full">
@@ -143,6 +169,53 @@ export default function TrinityOfFaithCaseStudy() {
                 className="rounded-2xl border border-white/10 bg-zinc-900/60 p-7 transition hover:border-indigo-400/30"
               >
                 <h3 className="text-xl font-bold">{feature.title}</h3>
+                <p className="mt-4 text-sm leading-7 text-zinc-400">
+                  {feature.description}
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+            {/* CUSTOM-BUILT FUNCTIONALITY */}
+      <section className="border-t border-white/10 px-5 py-20 sm:px-8">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+            Custom-Built Functionality
+          </h2>
+
+          <p className="mt-5 max-w-3xl leading-8 text-zinc-400">
+            Custom administrative and publishing tools built
+            specifically for the parish partnership, without
+            pre-made templates or traditional CMS platforms.
+          </p>
+
+          <div className="mt-12 grid gap-6 md:grid-cols-3">
+            {[
+              {
+                title: "Centralised Publishing",
+                description:
+                  "A single update to Fr Joe's weekly reflection automatically updates the homepage preview and the full reflection archive.",
+              },
+              {
+                title: "Multi-Parish Administration",
+                description:
+                  "A login system allowing all three parish offices to upload weekly newsletters in two or three clicks, available to view or download on desktop and mobile.",
+              },
+              {
+                title: "Automated Instagram Updates",
+                description:
+                  "Responsive Instagram displays with manual refresh controls for super administrators and a scheduled daily refresh to retrieve new posts.",
+              },
+            ].map((feature) => (
+              <article
+                key={feature.title}
+                className="rounded-2xl border border-white/10 bg-zinc-900/60 p-7"
+              >
+                <h3 className="text-xl font-bold">
+                  {feature.title}
+                </h3>
                 <p className="mt-4 text-sm leading-7 text-zinc-400">
                   {feature.description}
                 </p>
